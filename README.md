@@ -6,6 +6,8 @@ Hey mmaurogg!
 
 Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
+This repository already includes an MCP configuration file at `.vscode/mcp.json`, and the core app is ready for issue-based improvements.
+
 Remember, it's self-paced so feel free to take a break! ☕️
 
 [![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/mmaurogg/skills-integrate-mcp-with-copilot/issues/1)
